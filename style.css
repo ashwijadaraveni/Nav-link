@@ -1,0 +1,44 @@
+.main{
+width: 500px;
+height: 500px;
+border: 3px solid;
+display: flex;
+justify-content: space-between;
+align-items: start;
+flex-wrap: wrap;
+}
+.child{
+font-size: 2rem;
+background-color: bisque;
+ color: rgb(231, 89, 231);
+}
+#checked{
+    display: none;
+}
+#checkbox{
+display: none;
+}
+i{
+font-size: 2rem;
+display: none;
+}
+.child{
+    display: block;
+}
+
+@media screen and (width < 500px ){
+     .child{
+        display: none;
+     }
+     i{
+        display: block;
+     }
+     #checkbox:checked ~.child{
+        display: block;
+        flex-wrap: nowrap;
+     }
+     #checkbox{
+        display: none;
+     }
+}
+
